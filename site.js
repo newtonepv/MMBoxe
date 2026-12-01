@@ -189,8 +189,8 @@
       if (f.email.value.trim()) lines.push('E-mail: ' + f.email.value.trim());
       var url = whatsappUrl(lines.join('\n'));
       window.open(url, '_blank', 'noopener');
-      message.innerHTML = 'Abrimos o WhatsApp com os dados preenchidos. Envie a mensagem para a equipe concluir seu interesse. ' +
-        'Se não abriu, <a href="' + url.replace(/"/g, '&quot;') + '" target="_blank" rel="noopener noreferrer">clique aqui</a>.';
+      message.innerHTML = 'Abrimos o WhatsApp com os dados preenchidos. Confira se escolheu o contato correto e toque em Enviar; a mensagem ainda não foi enviada. ' +
+        'Se o WhatsApp não abriu, <a href="' + url.replace(/"/g, '&quot;') + '" target="_blank" rel="noopener noreferrer">clique aqui</a>.';
     });
   }
 })();
