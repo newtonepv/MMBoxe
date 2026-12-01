@@ -206,7 +206,7 @@ img { max-width: 100%; display: block; }
 .person h3 { margin-top: 16px; font-size: 24px; font-weight: 600; }
 .person p { margin-top: 8px; color: var(--ink-muted); }
 
-.quote { display: flex; flex-direction: column; justify-content: space-between; gap: 24px; }
+.quote { display: flex; flex-direction: column; justify-content: space-between; gap: 24px; margin: 0; }
 .quote blockquote { margin: 0; font-size: 20px; font-weight: 500; line-height: 30px; }
 .author { display: flex; align-items: center; gap: 12px; }
 .author__avatar { width: 44px; height: 44px; border-radius: 50%; background: var(--border); }
@@ -355,7 +355,7 @@ img { max-width: 100%; display: block; }
 .footer__brand { max-width: 420px; }
 .footer__brand p { margin-top: 16px; opacity: 0.75; }
 .footer__cols { display: flex; gap: 64px; }
-.footer h4 { margin: 0 0 14px; font-size: 16px; font-weight: 600; }
+.footer h3 { margin: 0 0 14px; font-size: 16px; font-weight: 600; }
 .footer li { margin-bottom: 14px; opacity: 0.75; }
 .footer li a:hover { opacity: 1; text-decoration: underline; }
 .footer__bottom { margin-top: 48px; font-size: 14px; opacity: 0.6; }
