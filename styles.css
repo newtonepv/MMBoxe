@@ -456,11 +456,11 @@ img { max-width: 100%; display: block; }
   flex: 0 0 auto; text-decoration: none; line-height: 1;
  border-radius: 5px; padding: 4px;
 }
-.navbar > a.logo .mm-brand-image { width: 82px; height: 72px; display: block; object-fit: contain; }
-.footer__brand > a.logo .mm-brand-image { width: 112px; height: 96px; display: block; object-fit: contain; }
+.navbar > a.logo .mm-brand-image { width: 120px; height: 72px; display: block; object-fit: cover; border-radius: 8px; }
+.footer__brand > a.logo .mm-brand-image { width: 150px; height: 96px; display: block; object-fit: cover; border-radius: 8px; }
 @media (max-width: 640px) {
-  .navbar > a.logo .mm-brand-image { width: 68px; height: 60px; }
-  .footer__brand > a.logo .mm-brand-image { width: 96px; height: 82px; }
+  .navbar > a.logo .mm-brand-image { width: 100px; height: 60px; }
+  .footer__brand > a.logo .mm-brand-image { width: 128px; height: 82px; }
 }
 
 
